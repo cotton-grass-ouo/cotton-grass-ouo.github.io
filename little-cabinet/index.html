@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小櫃子－日用品用量與補貨紀錄</title>
+<meta name="description" content="小櫃子把家裡的日用品擺上一座小木櫃：記下每一瓶用了幾天，預估還剩幾天、什麼時候該補貨。資料只存在手機，不用帳號，沒有廣告。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小櫃子－日用品用量與補貨紀錄">
+<meta property="og:description" content="記下每一瓶日用品用了幾天，預估還剩幾天、什麼時候該補貨。資料只存在手機，不用帳號。">
+<meta property="og:image" content="https://cotton-grass-ouo.github.io/little-cabinet/img/og-image.png">
+<meta property="og:url" content="https://cotton-grass-ouo.github.io/little-cabinet/">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<!--
+  小櫃子（Little Cabinet，com.cottongrassouo.littlecabinet）行銷頁。
+  網址 https://cotton-grass-ouo.github.io/little-cabinet/（repo cotton-grass-ouo.github.io，檔案 little-cabinet/index.html）。
+  功能描述要跟 Play 商店說明一致（App repo 的 docs/play-store/listing.md）。
+  「加入測試」按鈕：封閉測試開放後，把 aria-disabled 拿掉、href 換成 Google Group 或 Play 測試連結。
+-->
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <img class="hero-icon" src="img/icon.svg" width="96" height="96" alt="小櫃子圖示：一座雙層小木櫃">
+      <h1>小櫃子</h1>
+      <p class="tagline">日用品還剩幾天、<br>何時該補貨，一眼就知道。</p>
+      <p class="lead">把洗髮精、牙膏、衛生紙擺上一座小木櫃。開新的時記一下、用完時按一下，小櫃子就會算出平均多久用完一瓶，提前告訴你該補貨了。</p>
+      <div class="cta">
+        <a class="btn" id="join" aria-disabled="true" role="link">封閉測試即將開放</a>
+      </div>
+      <p class="cta-note">Android 8.0 以上・免費・沒有廣告・不用帳號</p>
+    </div>
+    <div class="phone">
+      <img src="img/shot-01.png" width="540" height="1099" alt="小櫃子首頁：廚房、玄關、浴室三座櫃子，每樣用品掛著吊牌寫著剩幾天">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="features" aria-label="功能">
+
+    <article class="cabinet blue">
+      <div class="cabinet-top"><span class="plate">記錄</span></div>
+      <div class="cabinet-body">
+        <div>
+          <h2>每一瓶用了幾天，都記下來</h2>
+          <p>開新的一瓶時記一下，用完時按「用完了」，小櫃子就會算出這一瓶用了幾天。記過兩三瓶之後，就知道洗髮精平均多久用完一瓶、一年大約要買幾次。</p>
+          <ul>
+            <li>每一次開封都能寫備註：牌子、分給家人用……</li>
+            <li>分給別人用、換了容量的那一次，可以設成「不列入計算」，不會拉歪平均</li>
+            <li>忘了記也沒關係，以前的開封和購買都能補登、修改</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="img/shot-02.png" width="540" height="1099" loading="lazy" alt="洗髮精詳細頁：平均天數統計和歷次開封紀錄"></div>
+      </div>
+    </article>
+
+    <article class="cabinet pink flip">
+      <div class="cabinet-top"><span class="plate">補貨</span></div>
+      <div class="cabinet-body">
+        <div>
+          <h2>該買的，自動列進補貨清單</h2>
+          <p>小櫃子用平均天數加上家裡的庫存，算出可以撐到哪一天。撐不過你設定的提前天數，就標成「該補貨了」。</p>
+          <ul>
+            <li>右上角的購物籃列出缺貨和該補貨的用品</li>
+            <li>每一項都附上次買的單價、在哪裡買、買了幾個，還有最便宜的一次</li>
+            <li>逛賣場時打開，買完按「＋買了」順手記下</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="img/shot-04.png" width="540" height="1099" loading="lazy" alt="補貨清單：卸妝油缺貨了，展開後看得到備註、最便宜的一次和最近買的紀錄"></div>
+      </div>
+    </article>
+
+    <article class="cabinet green">
+      <div class="cabinet-top"><span class="plate">花費</span></div>
+      <div class="cabinet-body">
+        <div>
+          <h2>一年花多少，看得清清楚楚</h2>
+          <p>記下購買金額，就能看到今年花了多少、最近 12 個月的每月花費、哪些用品花最多，還有照目前的用量一年大約要花多少。</p>
+        </div>
+        <div class="phone"><img src="img/shot-06.png" width="540" height="1099" loading="lazy" alt="花費頁：今年花費、12 個月長條圖和花費排行"></div>
+      </div>
+    </article>
+
+    <article class="cabinet flip">
+      <div class="cabinet-top"><span class="plate">外觀</span></div>
+      <div class="cabinet-body">
+        <div>
+          <h2>照你的喜好擺櫃子</h2>
+          <ul>
+            <li>用品依地點（浴室、廚房、玄關…）或類別分到不同的小櫃子，也可以依狀態排，需要處理的集中在一起</li>
+            <li>櫃子有 7 種木頭顏色，標籤可以選吊牌或標籤軌</li>
+            <li>內建 45 張用品插圖，也可以改用 emoji</li>
+            <li>支援深色模式和大字級</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="img/shot-07.png" width="540" height="1099" loading="lazy" alt="深色模式首頁：儲藏室、陽台、廚房、玄關幾座不同顏色和寬度的櫃子"></div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="privacy-box narrow" aria-labelledby="local">
+    <h2 id="local">資料只存在你的手機</h2>
+    <ul class="checks">
+      <li>不用註冊、不用登入</li>
+      <li>App 沒有網路權限，你記的內容不會上傳到任何地方</li>
+      <li>沒有廣告，也沒有任何追蹤或分析工具</li>
+      <li>可以匯出成 JSON 檔備份，換手機時再匯入</li>
+    </ul>
+    <p>詳細內容請看<a href="privacy/">隱私權政策</a>。</p>
+  </section>
+
+  <section class="faq narrow" aria-labelledby="faq">
+    <h2 id="faq">常見問題</h2>
+
+    <details>
+      <summary>換手機時，資料怎麼搬過去？</summary>
+      <div>
+        <p>在舊手機打開「設定 → 匯出資料」，把 JSON 檔存到雲端硬碟或傳到新手機；在新手機安裝小櫃子之後，到「設定 → 匯入資料」選這個檔案。匯入會整份取代新手機上的資料。</p>
+        <p>如果你的手機開著 Google 備份，換手機時 Android 也可能自動把小櫃子的資料一起還原；保險起見，還是建議先匯出一份。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>小櫃子會跳通知提醒我補貨嗎？</summary>
+      <div>
+        <p>目前不會。小櫃子沒有系統通知，打開 App 時，首頁上方會列出比平常久、該補貨了的用品，右上角的購物籃也會顯示數量。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>還剩幾天是怎麼算的？</summary>
+      <div>
+        <p>用同一樣用品以前每一瓶用了幾天算出平均，再從這一瓶開封的日子往後推。設成「不列入計算」的那幾次不會算進平均。完整的算法寫在 App 的「設定 → 計算說明」。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>要錢嗎？有廣告嗎？</summary>
+      <div>
+        <p>免費，沒有廣告，也沒有付費功能。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>可以跟家人一起用、在兩支手機同步嗎？</summary>
+      <div>
+        <p>目前不行。小櫃子沒有網路功能，資料只存在一支手機裡。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>有 iPhone 版嗎？</summary>
+      <div>
+        <p>目前只有 Android 版，需要 Android 8.0 以上。</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>怎麼加入封閉測試？</summary>
+      <div>
+        <p>封閉測試還在準備中。開放之後，這一頁最上面的按鈕會換成加入連結，用你的 Google 帳號加入，就能從 Google Play 安裝測試版。</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="about narrow" aria-labelledby="about">
+    <h2 id="about">關於開發者</h2>
+    <p>小櫃子是木棉草一個人開發和維護的小 App。有問題或建議，歡迎從 App 的「設定 → 意見回饋」，或下面的連結告訴我。</p>
+  </section>
+
+</main>
+
+<footer class="floor">
+  <div class="wrap">
+    <nav aria-label="頁尾">
+      <ul>
+        <li><a href="privacy/">隱私權政策</a></li>
+        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeIQjb917r3OLWpfsjpkOpkoGBr6eNxfqgp1F_IHC3Onzm70g/viewform">意見回饋</a></li>
+        <li><a href="mailto:lisa.programmer+littlecabinet@gmail.com">寄信給我</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 木棉草・小櫃子</p>
+  </div>
+</footer>
+
+</body>
+</html>
