@@ -19,7 +19,7 @@
   小櫃子（Little Cabinet，com.cottongrassouo.littlecabinet）行銷頁。
   網址 https://cotton-grass-ouo.github.io/little-cabinet/（repo cotton-grass-ouo.github.io，檔案 little-cabinet/index.html）。
   功能描述要跟 Play 商店說明一致（App repo 的 docs/play-store/listing.md）。
-  「加入測試」按鈕：封閉測試開放後，把 aria-disabled 拿掉、href 換成 Google Group 或 Play 測試連結。
+  「加入測試」：2026-11-29 封閉測試開放，兩個按鈕依序是 Google 群組、Play 測試加入頁。正式上架後改成 Play 商店連結，FAQ「怎麼加入封閉測試？」一起改。
 -->
 </head>
 <body>
@@ -32,8 +32,10 @@
       <p class="tagline">日用品還剩幾天、<br>何時該補貨，一眼就知道。</p>
       <p class="lead">把洗髮精、牙膏、衛生紙擺上一座小木櫃。開新的時記一下、用完時按一下，小櫃子就會算出平均多久用完一瓶，提前告訴你該補貨了。</p>
       <div class="cta">
-        <a class="btn" id="join" aria-disabled="true" role="link">封閉測試即將開放</a>
+        <a class="btn" id="join" href="https://groups.google.com/g/little-cabinet-testers">① 加入測試群組</a>
+        <a class="btn" id="optin" href="https://play.google.com/apps/testing/com.cottongrassouo.littlecabinet">② 成為測試人員</a>
       </div>
+      <p class="cta-note">封閉測試招募中：兩步都要用手機 Play 商店登入的 Google 帳號</p>
       <p class="cta-note">Android 8.0 以上・免費・沒有廣告・不用帳號</p>
     </div>
     <div class="phone">
@@ -167,7 +169,13 @@
     <details>
       <summary>怎麼加入封閉測試？</summary>
       <div>
-        <p>封閉測試還在準備中。開放之後，這一頁最上面的按鈕會換成加入連結，用你的 Google 帳號加入，就能從 Google Play 安裝測試版。</p>
+        <p>需要 Android 手機，三個步驟都用<strong>手機 Play 商店登入的那個 Google 帳號</strong>：</p>
+        <ol>
+          <li>打開 <a href="https://groups.google.com/g/little-cabinet-testers">小櫃子測試群組</a>，按「加入群組」。</li>
+          <li>打開 <a href="https://play.google.com/apps/testing/com.cottongrassouo.littlecabinet">Google Play 測試加入頁</a>，按「成為測試人員」。</li>
+          <li>從 <a href="https://play.google.com/store/apps/details?id=com.cottongrassouo.littlecabinet">Google Play</a> 安裝。封閉測試的 App 在 Play 商店搜尋不到，要用這個連結。</li>
+        </ol>
+        <p>Google 規定上架前要有 12 位以上的測試者連續參加 14 天，所以加入後請先不要退出群組或測試，謝謝！剛加入時如果 Play 顯示找不到，等幾分鐘到幾小時再試。</p>
       </div>
     </details>
   </section>
