@@ -19,7 +19,7 @@
   小櫃子（Little Cabinet，com.cottongrassouo.littlecabinet）行銷頁。
   網址 https://cotton-grass-ouo.github.io/little-cabinet/（repo cotton-grass-ouo.github.io，檔案 little-cabinet/index.html）。
   功能描述要跟 Play 商店說明一致（App repo 的 docs/play-store/listing.md）。
-  「加入測試」：2026-11-29 封閉測試開放，兩個按鈕依序是 Google 群組、Play 測試加入頁。正式上架後改成 Play 商店連結，FAQ「怎麼加入封閉測試？」一起改。
+  「加入測試」：2026-11-29 封閉測試開放，三個按鈕依序是 Google 群組、Play 測試加入頁、Play 商店頁（按完 ② 要等 5～10 分鐘才找得到）。正式上架後改成 Play 商店連結，FAQ「怎麼加入封閉測試？」一起改。
 -->
 </head>
 <body>
@@ -34,8 +34,10 @@
       <div class="cta">
         <a class="btn" id="join" href="https://groups.google.com/g/little-cabinet-testers">① 加入測試群組</a>
         <a class="btn" id="optin" href="https://play.google.com/apps/testing/com.cottongrassouo.littlecabinet">② 成為測試人員</a>
+        <a class="btn" id="install" href="https://play.google.com/store/apps/details?id=com.cottongrassouo.littlecabinet">③ 從 Google Play 安裝</a>
       </div>
-      <p class="cta-note">封閉測試招募中：兩步都要用手機 Play 商店登入的 Google 帳號</p>
+      <p class="cta-note">封閉測試招募中：三步都用手機 Play 商店登入的那個 Google 帳號。按完 ② 要等 5～10 分鐘，③ 才找得到。</p>
+      <p class="cta-note">從 LINE、Threads 打開這一頁的話，請先用右上角的選單改用 Chrome 開啟。卡住了請看下面的<a href="#join-faq">常見問題</a>。</p>
       <p class="cta-note">Android 8.0 以上・免費・沒有廣告・不用帳號</p>
     </div>
     <div class="phone">
@@ -166,16 +168,23 @@
       </div>
     </details>
 
-    <details>
-      <summary>怎麼加入封閉測試？</summary>
+    <details open>
+      <summary id="join-faq">怎麼加入封閉測試？</summary>
       <div>
-        <p>需要 Android 手機，三個步驟都用<strong>手機 Play 商店登入的那個 Google 帳號</strong>：</p>
+        <p>需要 Android 8.0 以上的手機（iPhone 還不行）。三個步驟都用<strong>手機 Play 商店登入的那個 Google 帳號</strong>，大約 5 分鐘，再等 10 分鐘：</p>
         <ol>
           <li>打開 <a href="https://groups.google.com/g/little-cabinet-testers">小櫃子測試群組</a>，按「加入群組」。</li>
           <li>打開 <a href="https://play.google.com/apps/testing/com.cottongrassouo.littlecabinet">Google Play 測試加入頁</a>，按「成為測試人員」。</li>
-          <li>從 <a href="https://play.google.com/store/apps/details?id=com.cottongrassouo.littlecabinet">Google Play</a> 安裝。封閉測試的 App 在 Play 商店搜尋不到，要用這個連結。</li>
+          <li><strong>等 5～10 分鐘</strong>，再從 <a href="https://play.google.com/store/apps/details?id=com.cottongrassouo.littlecabinet">Google Play</a> 安裝。封閉測試的 App 在 Play 商店搜尋不到，要用這個連結。</li>
         </ol>
-        <p>Google 規定上架前要有 12 位以上的測試者連續參加 14 天，所以加入後請先不要退出群組或測試，謝謝！剛加入時如果 Play 顯示找不到，等幾分鐘到幾小時再試。</p>
+        <p>卡住的話：</p>
+        <ul>
+          <li><strong>從 LINE、Threads 點連結</strong>會在 App 內建的瀏覽器打開，常常沒有登入 Google。請用右上角的選單改用 Chrome 開啟，並確認 Chrome 右上角的頭像就是 Play 商店用的帳號。</li>
+          <li><strong>群組頁打不開、沒有「加入群組」按鈕</strong>：確認已經登入；學校或公司的 Google 帳號可能不能加入外部群組，請換一般 Gmail 帳號。</li>
+          <li><strong>第 2 步顯示「App not available」</strong>：還沒加入群組，或是用了別的帳號。</li>
+          <li><strong>第 3 步顯示「找不到項目」</strong>：剛成為測試人員還沒生效，再等幾分鐘；或是 Play 商店右上角的帳號跟加入時的不一樣。</li>
+        </ul>
+        <p>Google 規定上架前要有 12 位以上的測試者連續參加 14 天，所以加入後請先不要退出群組或測試，謝謝！</p>
       </div>
     </details>
   </section>
